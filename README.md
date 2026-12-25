@@ -47,3 +47,4 @@ pytest && python run.py
 - No manual check of the pairs is recorded and none was rejected. To leave one out, list it from
   `results/pairs.csv` in `rejected_pairs.csv`. One source question is itself ungrammatical ("What pope as ...").
 - On a slow machine the sample is reduced and `results/results.json` records it; this did not happen here.
+- Code: MIT. The questions, passages and answers from SQuAD 2.0 in `results/` are licensed CC BY-SA 4.0.
