@@ -1,0 +1,4132 @@
+{
+  "pairs": [
+    {
+      "style": "polite",
+      "question_id": "571097baa58dae1900cd6a9c",
+      "question": "In what state is the largest Huguenot Society located?",
+      "rewrite": "Could you tell me in what state the largest Huguenot Society is located?",
+      "references": [
+        "Texas"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "571097baa58dae1900cd6a9c",
+      "question": "In what state is the largest Huguenot Society located?",
+      "rewrite": "I would like to know in what state the largest Huguenot Society is located.",
+      "references": [
+        "Texas"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Texas",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572872dd2ca10214002da37f",
+      "question": "Who discovered the Compton Effect?",
+      "rewrite": "Could you tell me who discovered the Compton Effect?",
+      "references": [
+        "Arthur H. Compton",
+        "Robert A. Millikan"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.2,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572872dd2ca10214002da37f",
+      "question": "Who discovered the Compton Effect?",
+      "rewrite": "I would like to know who discovered the Compton Effect.",
+      "references": [
+        "Arthur H. Compton",
+        "Robert A. Millikan"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.2,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Arthur H. Compton",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "571cde695efbb31900334e18",
+      "question": "Which organic compounds contain the greatest amount of oxygen by mass?",
+      "rewrite": "Could you tell me which organic compounds contain the greatest amount of oxygen by mass?",
+      "references": [
+        "carbohydrates"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "571cde695efbb31900334e18",
+      "question": "Which organic compounds contain the greatest amount of oxygen by mass?",
+      "rewrite": "I would like to know which organic compounds contain the greatest amount of oxygen by mass.",
+      "references": [
+        "carbohydrates"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "carbohydrates",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572940246aef051400154bef",
+      "question": "What councils assign tasks to the IPCC?",
+      "rewrite": "Could you tell me what councils assign tasks to the IPCC?",
+      "references": [
+        "WMO Executive Council and UNEP Governing Council"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "model_only": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "search_only": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "both": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572940246aef051400154bef",
+      "question": "What councils assign tasks to the IPCC?",
+      "rewrite": "I would like to know what councils assign tasks to the IPCC.",
+      "references": [
+        "WMO Executive Council and UNEP Governing Council"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "model_only": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "search_only": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        },
+        "both": {
+          "answer": "WMO and UNEP",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57378c9b1c456719005744a9",
+      "question": "What magnetic and electric force acts on a charge?",
+      "rewrite": "Could you tell me what magnetic and electric force acts on a charge?",
+      "references": [
+        "unified electromagnetic",
+        "unified electromagnetic force",
+        "electromagnetic"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Lorentz's Law",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Lorentz's Law",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Lorentz's Law",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Lorentz's Law",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57378c9b1c456719005744a9",
+      "question": "What magnetic and electric force acts on a charge?",
+      "rewrite": "I would like to know what magnetic and electric force acts on a charge.",
+      "references": [
+        "unified electromagnetic",
+        "unified electromagnetic force",
+        "electromagnetic"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Lorentz's Law",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Lorentz's Law describes the force on a charge moving in a magnetic field.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.15384615384615385
+        },
+        "search_only": {
+          "answer": "magnetic force",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.4
+        },
+        "both": {
+          "answer": "Lorentz's Law describes the force on a charge moving in a magnetic field.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.15384615384615385
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5729ea263f37b319004785c1",
+      "question": "How many tons of Saharan dust falls on the Amazon Basin each year?",
+      "rewrite": "Could you tell me how many tons of Saharan dust falls on the Amazon Basin each year?",
+      "references": [
+        "27.7 million tons",
+        "27.7 million"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "model_only": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "search_only": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "both": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5729ea263f37b319004785c1",
+      "question": "How many tons of Saharan dust falls on the Amazon Basin each year?",
+      "rewrite": "I would like to know how many tons of Saharan dust falls on the Amazon Basin each year.",
+      "references": [
+        "27.7 million tons",
+        "27.7 million"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "model_only": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "search_only": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "both": {
+          "answer": "182 million tons",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572f64ccb2c2fd14005680b8",
+      "question": "What happened to the rate of flow in the Rhine during the Rhine straightening program?",
+      "rewrite": "Could you tell me what happened to the rate of flow in the Rhine during the Rhine straightening program?",
+      "references": [
+        "increased",
+        "rate of flow was increased"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572f64ccb2c2fd14005680b8",
+      "question": "What happened to the rate of flow in the Rhine during the Rhine straightening program?",
+      "rewrite": "I would like to know what happened to the rate of flow in the Rhine during the Rhine straightening program.",
+      "references": [
+        "increased",
+        "rate of flow was increased"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "The rate of flow was increased.",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57275411dd62a815002e9b34",
+      "question": "What happens as they build phase 1?",
+      "rewrite": "Could you tell me what happens as they build phase 1?",
+      "references": [
+        "they design phase 2"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "model_only": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "search_only": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "both": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57275411dd62a815002e9b34",
+      "question": "What happens as they build phase 1?",
+      "rewrite": "I would like to know what happens as they build phase 1.",
+      "references": [
+        "they design phase 2"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "model_only": {
+          "answer": "Design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "search_only": {
+          "answer": "design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        },
+        "both": {
+          "answer": "Design phase 2",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8571428571428571
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5726a299dd62a815002e8ba0",
+      "question": "When was the European Convention on Human Rights established?",
+      "rewrite": "Could you tell me when the European Convention on Human Rights was established?",
+      "references": [
+        "1950"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5726a299dd62a815002e8ba0",
+      "question": "When was the European Convention on Human Rights established?",
+      "rewrite": "I would like to know when the European Convention on Human Rights was established.",
+      "references": [
+        "1950"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "1950",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5727c8863acd2414000dec4a",
+      "question": "How many residential dorms house upper class, sophomore, Jr, and Sr students?",
+      "rewrite": "Could you tell me how many residential dorms house upper class, sophomore, Jr, and Sr students?",
+      "references": [
+        "twelve residential Houses",
+        "twelve"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5727c8863acd2414000dec4a",
+      "question": "How many residential dorms house upper class, sophomore, Jr, and Sr students?",
+      "rewrite": "I would like to know how many residential dorms house upper class, sophomore, Jr, and Sr students.",
+      "references": [
+        "twelve residential Houses",
+        "twelve"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "12",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57377aac1c4567190057447a",
+      "question": "What equation desribed the physics of force before the current Schrodinger equation?",
+      "rewrite": "Could you tell me what equation desribed the physics of force before the current Schrodinger equation?",
+      "references": [
+        "Newtonian",
+        "Newtonian equations",
+        "Newtonian equations."
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Schrödinger equation",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Newtonian equations",
+          "changed": 1.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Schrödinger equation",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Newtonian equations",
+          "changed": 1.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57377aac1c4567190057447a",
+      "question": "What equation desribed the physics of force before the current Schrodinger equation?",
+      "rewrite": "I would like to know what equation desribed the physics of force before the current Schrodinger equation.",
+      "references": [
+        "Newtonian",
+        "Newtonian equations",
+        "Newtonian equations."
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Schrödinger equation",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Newtonian equations",
+          "changed": 1.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Schrödinger equation",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Newtonian equations",
+          "changed": 1.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57111992b654c5140001fb46",
+      "question": "What London neighborhood attracted Huguenot refugees?",
+      "rewrite": "Could you tell me what London neighborhood attracted Huguenot refugees?",
+      "references": [
+        "Shoreditch"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57111992b654c5140001fb46",
+      "question": "What London neighborhood attracted Huguenot refugees?",
+      "rewrite": "I would like to know what London neighborhood attracted Huguenot refugees.",
+      "references": [
+        "Shoreditch"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Wandsworth",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Spitalfields",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Wandsworth",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5737804dc3c5551400e51f10",
+      "question": "What nuclear forces only act at short distances?",
+      "rewrite": "Could you tell me what nuclear forces only act at short distances?",
+      "references": [
+        "strong and weak",
+        "strong and weak forces"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "weak forces",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "model_only": {
+          "answer": "The strong and weak forces act only at very short distances.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285714
+        },
+        "search_only": {
+          "answer": "weak forces",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "both": {
+          "answer": "The strong and weak forces act only at very short distances.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.5714285714285714
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5737804dc3c5551400e51f10",
+      "question": "What nuclear forces only act at short distances?",
+      "rewrite": "I would like to know what nuclear forces only act at short distances.",
+      "references": [
+        "strong and weak",
+        "strong and weak forces"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "weak forces",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "model_only": {
+          "answer": "The strong and weak forces are nuclear forces that act only at very short distances.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.4444444444444444
+        },
+        "search_only": {
+          "answer": "weak forces",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.6666666666666666
+        },
+        "both": {
+          "answer": "The strong and weak forces are nuclear forces that act only at very short distances.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.4444444444444444
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5727e0474b864d1900163f09",
+      "question": "What famous conductor went to Harvard?",
+      "rewrite": "Could you tell me what famous conductor went to Harvard?",
+      "references": [
+        "Leonard Bernstein"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5727e0474b864d1900163f09",
+      "question": "What famous conductor went to Harvard?",
+      "rewrite": "I would like to know what famous conductor went to Harvard.",
+      "references": [
+        "Leonard Bernstein"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Conductor George Gershwin",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "James Conant",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "James Conant",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5730b255396df919000962b1",
+      "question": "When was the Russian Policy \"Indigenization\" defunded?",
+      "rewrite": "Could you tell me when the Russian Policy \"Indigenization\" was defunded?",
+      "references": [
+        "1932"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": -0.5
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5730b255396df919000962b1",
+      "question": "When was the Russian Policy \"Indigenization\" defunded?",
+      "rewrite": "I would like to know when the Russian Policy \"Indigenization\" was defunded.",
+      "references": [
+        "1932"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": -0.5
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "1932",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5711651050c2381900b54acd",
+      "question": "What components raise steam temperature above its saturated vapor point?",
+      "rewrite": "Could you tell me what components raise steam temperature above its saturated vapor point?",
+      "references": [
+        "superheaters"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.5,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5711651050c2381900b54acd",
+      "question": "What components raise steam temperature above its saturated vapor point?",
+      "rewrite": "I would like to know what components raise steam temperature above its saturated vapor point.",
+      "references": [
+        "superheaters"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.5,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Superheaters",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5725c743ec44d21400f3d54b",
+      "question": "Who elects the members of the European Parliament?",
+      "rewrite": "Could you tell me who elects the members of the European Parliament?",
+      "references": [
+        "citizens"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Parliament elects the members of the European Parliament.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Parliament can formally request the Commission to submit a legislative proposal but the Commission can reject such a suggestion, giving reasons.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The Parliament elects the members of the European Parliament.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The Parliament can formally request the Commission to submit a legislative proposal but the Commission can reject such a suggestion, giving reasons.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5725c743ec44d21400f3d54b",
+      "question": "Who elects the members of the European Parliament?",
+      "rewrite": "I would like to know who elects the members of the European Parliament.",
+      "references": [
+        "citizens"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Parliament elects the members of the European Parliament.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Parliament can formally request the Commission to submit a legislative proposal but the Commission can reject such a suggestion, giving reasons.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The Parliament can formally request the Commission to submit a legislative proposal but the Commission can reject such a suggestion, giving reasons.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The Parliament can formally request the Commission to submit a legislative proposal but the Commission can reject such a suggestion, giving reasons.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57268220f1498d1400e8e216",
+      "question": "Who analyzes rock samples from drill cores in the lab?",
+      "rewrite": "Could you tell me who analyzes rock samples from drill cores in the lab?",
+      "references": [
+        "biostratigraphers"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57268220f1498d1400e8e216",
+      "question": "Who analyzes rock samples from drill cores in the lab?",
+      "rewrite": "I would like to know who analyzes rock samples from drill cores in the lab.",
+      "references": [
+        "biostratigraphers"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Biostratigraphers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572905ce1d04691400778f83",
+      "question": "What type of cells engulf or eat pathogens and foreign particles?",
+      "rewrite": "Could you tell me what type of cells engulf or eat pathogens and foreign particles?",
+      "references": [
+        "phagocytes"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572905ce1d04691400778f83",
+      "question": "What type of cells engulf or eat pathogens and foreign particles?",
+      "rewrite": "I would like to know what type of cells engulf or eat pathogens and foreign particles.",
+      "references": [
+        "phagocytes"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Phagocytes",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57300e2604bcaa1900d770bb",
+      "question": "Who stated he wanted Israel to vanish?",
+      "rewrite": "Could you tell me who stated he wanted Israel to vanish?",
+      "references": [
+        "President Mahmoud Ahmadinejad"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        },
+        "model_only": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        },
+        "search_only": {
+          "answer": "Anwar Sadat",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57300e2604bcaa1900d770bb",
+      "question": "Who stated he wanted Israel to vanish?",
+      "rewrite": "I would like to know who stated he wanted Israel to vanish.",
+      "references": [
+        "President Mahmoud Ahmadinejad"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        },
+        "model_only": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        },
+        "search_only": {
+          "answer": "Anwar Sadat",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Mahmoud Ahmadinejad",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.8
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572655e5f1498d1400e8dc5f",
+      "question": "Where is the aboral organ located?",
+      "rewrite": "Could you tell me where the aboral organ is located?",
+      "references": [
+        "at the opposite end from the mouth",
+        "the opposite end from the mouth",
+        "opposite end from the mouth"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572655e5f1498d1400e8dc5f",
+      "question": "Where is the aboral organ located?",
+      "rewrite": "I would like to know where the aboral organ is located.",
+      "references": [
+        "at the opposite end from the mouth",
+        "the opposite end from the mouth",
+        "opposite end from the mouth"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "at the opposite end from the mouth",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "The aboral organ is located at the opposite end from the mouth.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.7142857142857143
+        },
+        "both": {
+          "answer": "The aboral organ is located at the opposite end from the mouth.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.7142857142857143
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "570961aa200fba1400367f18",
+      "question": "What platform caused BSkyB to end their analogue service?",
+      "rewrite": "Could you tell me what platform caused BSkyB to end their analogue service?",
+      "references": [
+        "Sky Digital",
+        "Sky Digital platform"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "570961aa200fba1400367f18",
+      "question": "What platform caused BSkyB to end their analogue service?",
+      "rewrite": "I would like to know what platform caused BSkyB to end their analogue service.",
+      "references": [
+        "Sky Digital",
+        "Sky Digital platform"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Sky Digital",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5733f8dc4776f419006615f9",
+      "question": "Who won the battle of Lake George?",
+      "rewrite": "Could you tell me who won the battle of Lake George?",
+      "references": [
+        "inconclusively, with both sides withdrawing from the field",
+        "The battle ended inconclusively",
+        "ended inconclusively",
+        "both sides withdrawing from the field"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5733f8dc4776f419006615f9",
+      "question": "Who won the battle of Lake George?",
+      "rewrite": "I would like to know who won the battle of Lake George.",
+      "references": [
+        "inconclusively, with both sides withdrawing from the field",
+        "The battle ended inconclusively",
+        "ended inconclusively",
+        "both sides withdrawing from the field"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Johnson",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "571c3c47dd7acb1400e4c09e",
+      "question": "What life process produces oxygen in the presence of light?",
+      "rewrite": "Could you tell me what life process produces oxygen in the presence of light?",
+      "references": [
+        "photosynthesis",
+        "living organisms"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "571c3c47dd7acb1400e4c09e",
+      "question": "What life process produces oxygen in the presence of light?",
+      "rewrite": "I would like to know what life process produces oxygen in the presence of light.",
+      "references": [
+        "photosynthesis",
+        "living organisms"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Photosynthesis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572665ff708984140094c4c3",
+      "question": "What principle relates to the formation of faults and the age of the sequences through which they cut?",
+      "rewrite": "Could you tell me what principle relates to the formation of faults and the age of the sequences through which they cut?",
+      "references": [
+        "The principle of cross-cutting relationships",
+        "cross-cutting relationships"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572665ff708984140094c4c3",
+      "question": "What principle relates to the formation of faults and the age of the sequences through which they cut?",
+      "rewrite": "I would like to know what principle relates to the formation of faults and the age of the sequences through which they cut.",
+      "references": [
+        "The principle of cross-cutting relationships",
+        "cross-cutting relationships"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Cross-cutting relationships",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "56de4b5c4396321400ee279a",
+      "question": "Who used the church to unify themselves?",
+      "rewrite": "Could you tell me who used the church to unify themselves?",
+      "references": [
+        "dukes",
+        "the dukes"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": 0.43067655807339306
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Huguenots used the church to unify themselves.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Huguenots used the church to unify themselves.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Huguenots",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Huguenots",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "56de4b5c4396321400ee279a",
+      "question": "Who used the church to unify themselves?",
+      "rewrite": "I would like to know who used the church to unify themselves.",
+      "references": [
+        "dukes",
+        "the dukes"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.0,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": 0.43067655807339306
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Huguenots used the church to unify themselves.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Huguenots used the church to unify themselves.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Huguenots",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Huguenots",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572659ea5951b619008f7054",
+      "question": "What runs from the balancer in the statocyst to the comb rows?",
+      "rewrite": "Could you tell me what runs from the balancer in the statocyst to the comb rows?",
+      "references": [
+        "ciliary groove",
+        "a ciliary groove"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572659ea5951b619008f7054",
+      "question": "What runs from the balancer in the statocyst to the comb rows?",
+      "rewrite": "I would like to know what runs from the balancer in the statocyst to the comb rows.",
+      "references": [
+        "ciliary groove",
+        "a ciliary groove"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "ciliary groove",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57287e512ca10214002da3f9",
+      "question": "Which languages used the Phags-pa script?",
+      "rewrite": "Could you tell me which languages used the Phags-pa script?",
+      "references": [
+        "Mongolian, Tibetan, and Chinese"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57287e512ca10214002da3f9",
+      "question": "Which languages used the Phags-pa script?",
+      "rewrite": "I would like to know which languages used the Phags-pa script.",
+      "references": [
+        "Mongolian, Tibetan, and Chinese"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.2,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Mongolian, Tibetan, and Chinese",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5727478cf1498d1400e8f59e",
+      "question": "Who receives higher salaries at private schools that charge higher tuition?",
+      "rewrite": "Could you tell me who receives higher salaries at private schools that charge higher tuition?",
+      "references": [
+        "teachers",
+        "best teachers"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.5,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "teachers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "The best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.18181818181818182
+        },
+        "search_only": {
+          "answer": "teachers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "The best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.18181818181818182
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5727478cf1498d1400e8f59e",
+      "question": "Who receives higher salaries at private schools that charge higher tuition?",
+      "rewrite": "I would like to know who receives higher salaries at private schools that charge higher tuition.",
+      "references": [
+        "teachers",
+        "best teachers"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.5,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "teachers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "The best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.18181818181818182
+        },
+        "search_only": {
+          "answer": "teachers",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "The best teachers and also used to provide enriched learning environments, including a low student to teacher ratio, small class sizes and",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.18181818181818182
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572a0ce11d04691400779700",
+      "question": "What bacteria lives inside a protective capsule that serves to prevent cell lysis?",
+      "rewrite": "Could you tell me what bacteria lives inside a protective capsule that serves to prevent cell lysis?",
+      "references": [
+        "Mycobacterium tuberculosis"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mycobacterium tuberculosis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Mycobacterium tuberculosis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Salmonella",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Salmonella",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572a0ce11d04691400779700",
+      "question": "What bacteria lives inside a protective capsule that serves to prevent cell lysis?",
+      "rewrite": "I would like to know what bacteria lives inside a protective capsule that serves to prevent cell lysis.",
+      "references": [
+        "Mycobacterium tuberculosis"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Mycobacterium tuberculosis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Mycobacterium tuberculosis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Salmonella",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Mycobacterium tuberculosis",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57300911947a6a140053cfba",
+      "question": "Who threw gold into the Rhine, according to legend?",
+      "rewrite": "Could you tell me who threw gold into the Rhine, according to legend?",
+      "references": [
+        "Hagen"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57300911947a6a140053cfba",
+      "question": "Who threw gold into the Rhine, according to legend?",
+      "rewrite": "I would like to know who threw gold into the Rhine, according to legend.",
+      "references": [
+        "Hagen"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Hagen",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "57280e1aff5b5019007d9bed",
+      "question": "Who discovered pottery found on Black Hammock Island?",
+      "rewrite": "Could you tell me who discovered pottery found on Black Hammock Island?",
+      "references": [
+        "a University of North Florida team",
+        "University of North Florida"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "57280e1aff5b5019007d9bed",
+      "question": "Who discovered pottery found on Black Hammock Island?",
+      "rewrite": "I would like to know who discovered pottery found on Black Hammock Island.",
+      "references": [
+        "a University of North Florida team",
+        "University of North Florida"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "University of North Florida",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "571156152419e3140095559c",
+      "question": "Who invented the notion of a steam engine's duty?",
+      "rewrite": "Could you tell me who invented the notion of a steam engine's duty?",
+      "references": [
+        "Watt"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.5,
+          "ndcg_change": -0.13092975357145753
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "571156152419e3140095559c",
+      "question": "Who invented the notion of a steam engine's duty?",
+      "rewrite": "I would like to know who invented the notion of a steam engine's duty.",
+      "references": [
+        "Watt"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": -0.20025319549806447
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "Thomas Savery",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572facb0a23a5019007fc865",
+      "question": "Why were the initial suggestions for a devolved parliament before 1914 shelved?",
+      "rewrite": "Could you tell me why the initial suggestions for a devolved parliament before 1914 were shelved?",
+      "references": [
+        "First World War.",
+        "First World War",
+        "the outbreak of the First World War"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "model_only": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "search_only": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "both": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572facb0a23a5019007fc865",
+      "question": "Why were the initial suggestions for a devolved parliament before 1914 shelved?",
+      "rewrite": "I would like to know why the initial suggestions for a devolved parliament before 1914 were shelved.",
+      "references": [
+        "First World War.",
+        "First World War",
+        "the outbreak of the First World War"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "model_only": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "search_only": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        },
+        "both": {
+          "answer": "The lack of a Parliament of Scotland remained an important element in Scottish national identity.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.11764705882352941
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572863363acd2414000df989",
+      "question": "Who made up 19% of the student body in the 2012 Spring Quarter?",
+      "rewrite": "Could you tell me who made up 19% of the student body in the 2012 Spring Quarter?",
+      "references": [
+        "international students"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": -0.36907024642854247
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572863363acd2414000df989",
+      "question": "Who made up 19% of the student body in the 2012 Spring Quarter?",
+      "rewrite": "I would like to know who made up 19% of the student body in the 2012 Spring Quarter.",
+      "references": [
+        "international students"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The University of Chicago",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572fadcbb2c2fd140056832d",
+      "question": "What percentage of Scotland's voting population failed to actually vote?",
+      "rewrite": "Could you tell me what percentage of Scotland's voting population failed to actually vote?",
+      "references": [
+        "32.9%"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572fadcbb2c2fd140056832d",
+      "question": "What percentage of Scotland's voting population failed to actually vote?",
+      "rewrite": "I would like to know what percentage of Scotland's voting population failed to actually vote.",
+      "references": [
+        "32.9%"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "32.9%",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5726ddf6f1498d1400e8ee08",
+      "question": "Who wrote about the distillation of drinking water from sea water?",
+      "rewrite": "Could you tell me who wrote about the distillation of drinking water from sea water?",
+      "references": [
+        "Al-Muwaffaq"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.38685280723454163,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": 0.04382375083885143
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Joseph Priestley",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "John Smeaton",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Joseph Priestley",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "John Smeaton",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5726ddf6f1498d1400e8ee08",
+      "question": "Who wrote about the distillation of drinking water from sea water?",
+      "rewrite": "I would like to know who wrote about the distillation of drinking water from sea water.",
+      "references": [
+        "Al-Muwaffaq"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 0.38685280723454163,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": 0.04382375083885143
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Joseph Priestley",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "John Smeaton",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "Joseph Priestley",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "John Smeaton",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "573330444776f41900660758",
+      "question": "What pope as a native of Poland?",
+      "rewrite": "Could you tell me what pope as a native of Poland?",
+      "references": [
+        "John Paul II"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.6,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "573330444776f41900660758",
+      "question": "What pope as a native of Poland?",
+      "rewrite": "I would like to know what pope as a native of Poland.",
+      "references": [
+        "John Paul II"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.4,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "John Paul II",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "572ff293947a6a140053ce56",
+      "question": "Which river joins the Rhine in Duisburg?",
+      "rewrite": "Could you tell me which river joins the Rhine in Duisburg?",
+      "references": [
+        "Ruhr",
+        "The Ruhr"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.43067655807339306,
+          "ndcg_change": -0.20025319549806447
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Rhine joins the Rhine in Duisburg.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Rhine joins the Rhine in Duisburg at the Wesel-Datteln Canal.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The Rhine joins the Rhine in Duisburg.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The Rhine joins the Rhine in Duisburg in the Rhine-Ruhr region.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "572ff293947a6a140053ce56",
+      "question": "Which river joins the Rhine in Duisburg?",
+      "rewrite": "I would like to know which river joins the Rhine in Duisburg.",
+      "references": [
+        "Ruhr",
+        "The Ruhr"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 0.6309297535714575,
+          "ndcg_rewritten": 0.6309297535714575,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "The Rhine joins the Rhine in Duisburg.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "model_only": {
+          "answer": "The Rhine joins the Rhine in Duisburg at the Wesel-Datteln Canal.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "search_only": {
+          "answer": "The Rhine joins the Rhine in Duisburg.",
+          "changed": 0.0,
+          "exact_match": 0.0,
+          "token_f1": 0.0
+        },
+        "both": {
+          "answer": "The Rhine joins the Rhine in Duisburg in the Ruhr Area.",
+          "changed": 1.0,
+          "exact_match": 0.0,
+          "token_f1": 0.2222222222222222
+        }
+      }
+    },
+    {
+      "style": "polite",
+      "question_id": "5728e5224b864d1900165036",
+      "question": "Who lived in a tree to prevent it from being cut down as a form of civil disobedience?",
+      "rewrite": "Could you tell me who lived in a tree to prevent it from being cut down as a form of civil disobedience?",
+      "references": [
+        "Julia Butterfly Hill"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 0.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    },
+    {
+      "style": "indirect",
+      "question_id": "5728e5224b864d1900165036",
+      "question": "Who lived in a tree to prevent it from being cut down as a form of civil disobedience?",
+      "rewrite": "I would like to know who lived in a tree to prevent it from being cut down as a form of civil disobedience.",
+      "references": [
+        "Julia Butterfly Hill"
+      ],
+      "search": {
+        "bm25": {
+          "overlap": 1.0,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        },
+        "embeddings": {
+          "overlap": 0.8,
+          "prompt_changed": 1.0,
+          "ndcg_original": 1.0,
+          "ndcg_rewritten": 1.0,
+          "ndcg_change": 0.0
+        }
+      },
+      "cells": {
+        "original": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "model_only": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "search_only": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        },
+        "both": {
+          "answer": "Julia Butterfly Hill",
+          "changed": 0.0,
+          "exact_match": 1.0,
+          "token_f1": 1.0
+        }
+      }
+    }
+  ]
+}

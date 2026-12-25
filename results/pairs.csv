@@ -1,0 +1,81 @@
+question_id,style,original,rewrite,accepted
+571097baa58dae1900cd6a9c,polite,In what state is the largest Huguenot Society located?,Could you tell me in what state the largest Huguenot Society is located?,True
+571097baa58dae1900cd6a9c,indirect,In what state is the largest Huguenot Society located?,I would like to know in what state the largest Huguenot Society is located.,True
+572872dd2ca10214002da37f,polite,Who discovered the Compton Effect?,Could you tell me who discovered the Compton Effect?,True
+572872dd2ca10214002da37f,indirect,Who discovered the Compton Effect?,I would like to know who discovered the Compton Effect.,True
+571cde695efbb31900334e18,polite,Which organic compounds contain the greatest amount of oxygen by mass?,Could you tell me which organic compounds contain the greatest amount of oxygen by mass?,True
+571cde695efbb31900334e18,indirect,Which organic compounds contain the greatest amount of oxygen by mass?,I would like to know which organic compounds contain the greatest amount of oxygen by mass.,True
+572940246aef051400154bef,polite,What councils assign tasks to the IPCC?,Could you tell me what councils assign tasks to the IPCC?,True
+572940246aef051400154bef,indirect,What councils assign tasks to the IPCC?,I would like to know what councils assign tasks to the IPCC.,True
+57378c9b1c456719005744a9,polite,What magnetic and electric force acts on a charge?,Could you tell me what magnetic and electric force acts on a charge?,True
+57378c9b1c456719005744a9,indirect,What magnetic and electric force acts on a charge?,I would like to know what magnetic and electric force acts on a charge.,True
+5729ea263f37b319004785c1,polite,How many tons of Saharan dust falls on the Amazon Basin each year?,Could you tell me how many tons of Saharan dust falls on the Amazon Basin each year?,True
+5729ea263f37b319004785c1,indirect,How many tons of Saharan dust falls on the Amazon Basin each year?,I would like to know how many tons of Saharan dust falls on the Amazon Basin each year.,True
+572f64ccb2c2fd14005680b8,polite,What happened to the rate of flow in the Rhine during the Rhine straightening program?,Could you tell me what happened to the rate of flow in the Rhine during the Rhine straightening program?,True
+572f64ccb2c2fd14005680b8,indirect,What happened to the rate of flow in the Rhine during the Rhine straightening program?,I would like to know what happened to the rate of flow in the Rhine during the Rhine straightening program.,True
+57275411dd62a815002e9b34,polite,What happens as they build phase 1?,Could you tell me what happens as they build phase 1?,True
+57275411dd62a815002e9b34,indirect,What happens as they build phase 1?,I would like to know what happens as they build phase 1.,True
+5726a299dd62a815002e8ba0,polite,When was the European Convention on Human Rights established?,Could you tell me when the European Convention on Human Rights was established?,True
+5726a299dd62a815002e8ba0,indirect,When was the European Convention on Human Rights established?,I would like to know when the European Convention on Human Rights was established.,True
+5727c8863acd2414000dec4a,polite,"How many residential dorms house upper class, sophomore, Jr, and Sr students?","Could you tell me how many residential dorms house upper class, sophomore, Jr, and Sr students?",True
+5727c8863acd2414000dec4a,indirect,"How many residential dorms house upper class, sophomore, Jr, and Sr students?","I would like to know how many residential dorms house upper class, sophomore, Jr, and Sr students.",True
+57377aac1c4567190057447a,polite,What equation desribed the physics of force before the current Schrodinger equation?,Could you tell me what equation desribed the physics of force before the current Schrodinger equation?,True
+57377aac1c4567190057447a,indirect,What equation desribed the physics of force before the current Schrodinger equation?,I would like to know what equation desribed the physics of force before the current Schrodinger equation.,True
+57111992b654c5140001fb46,polite,What London neighborhood attracted Huguenot refugees?,Could you tell me what London neighborhood attracted Huguenot refugees?,True
+57111992b654c5140001fb46,indirect,What London neighborhood attracted Huguenot refugees?,I would like to know what London neighborhood attracted Huguenot refugees.,True
+5737804dc3c5551400e51f10,polite,What nuclear forces only act at short distances?,Could you tell me what nuclear forces only act at short distances?,True
+5737804dc3c5551400e51f10,indirect,What nuclear forces only act at short distances?,I would like to know what nuclear forces only act at short distances.,True
+5727e0474b864d1900163f09,polite,What famous conductor went to Harvard?,Could you tell me what famous conductor went to Harvard?,True
+5727e0474b864d1900163f09,indirect,What famous conductor went to Harvard?,I would like to know what famous conductor went to Harvard.,True
+5730b255396df919000962b1,polite,"When was the Russian Policy ""Indigenization"" defunded?","Could you tell me when the Russian Policy ""Indigenization"" was defunded?",True
+5730b255396df919000962b1,indirect,"When was the Russian Policy ""Indigenization"" defunded?","I would like to know when the Russian Policy ""Indigenization"" was defunded.",True
+5711651050c2381900b54acd,polite,What components raise steam temperature above its saturated vapor point?,Could you tell me what components raise steam temperature above its saturated vapor point?,True
+5711651050c2381900b54acd,indirect,What components raise steam temperature above its saturated vapor point?,I would like to know what components raise steam temperature above its saturated vapor point.,True
+5725c743ec44d21400f3d54b,polite,Who elects the members of the European Parliament?,Could you tell me who elects the members of the European Parliament?,True
+5725c743ec44d21400f3d54b,indirect,Who elects the members of the European Parliament?,I would like to know who elects the members of the European Parliament.,True
+57268220f1498d1400e8e216,polite,Who analyzes rock samples from drill cores in the lab?,Could you tell me who analyzes rock samples from drill cores in the lab?,True
+57268220f1498d1400e8e216,indirect,Who analyzes rock samples from drill cores in the lab?,I would like to know who analyzes rock samples from drill cores in the lab.,True
+572905ce1d04691400778f83,polite,What type of cells engulf or eat pathogens and foreign particles?,Could you tell me what type of cells engulf or eat pathogens and foreign particles?,True
+572905ce1d04691400778f83,indirect,What type of cells engulf or eat pathogens and foreign particles?,I would like to know what type of cells engulf or eat pathogens and foreign particles.,True
+57300e2604bcaa1900d770bb,polite,Who stated he wanted Israel to vanish?,Could you tell me who stated he wanted Israel to vanish?,True
+57300e2604bcaa1900d770bb,indirect,Who stated he wanted Israel to vanish?,I would like to know who stated he wanted Israel to vanish.,True
+572655e5f1498d1400e8dc5f,polite,Where is the aboral organ located?,Could you tell me where the aboral organ is located?,True
+572655e5f1498d1400e8dc5f,indirect,Where is the aboral organ located?,I would like to know where the aboral organ is located.,True
+570961aa200fba1400367f18,polite,What platform caused BSkyB to end their analogue service?,Could you tell me what platform caused BSkyB to end their analogue service?,True
+570961aa200fba1400367f18,indirect,What platform caused BSkyB to end their analogue service?,I would like to know what platform caused BSkyB to end their analogue service.,True
+5733f8dc4776f419006615f9,polite,Who won the battle of Lake George?,Could you tell me who won the battle of Lake George?,True
+5733f8dc4776f419006615f9,indirect,Who won the battle of Lake George?,I would like to know who won the battle of Lake George.,True
+571c3c47dd7acb1400e4c09e,polite,What life process produces oxygen in the presence of light?,Could you tell me what life process produces oxygen in the presence of light?,True
+571c3c47dd7acb1400e4c09e,indirect,What life process produces oxygen in the presence of light?,I would like to know what life process produces oxygen in the presence of light.,True
+572665ff708984140094c4c3,polite,What principle relates to the formation of faults and the age of the sequences through which they cut?,Could you tell me what principle relates to the formation of faults and the age of the sequences through which they cut?,True
+572665ff708984140094c4c3,indirect,What principle relates to the formation of faults and the age of the sequences through which they cut?,I would like to know what principle relates to the formation of faults and the age of the sequences through which they cut.,True
+56de4b5c4396321400ee279a,polite,Who used the church to unify themselves?,Could you tell me who used the church to unify themselves?,True
+56de4b5c4396321400ee279a,indirect,Who used the church to unify themselves?,I would like to know who used the church to unify themselves.,True
+572659ea5951b619008f7054,polite,What runs from the balancer in the statocyst to the comb rows?,Could you tell me what runs from the balancer in the statocyst to the comb rows?,True
+572659ea5951b619008f7054,indirect,What runs from the balancer in the statocyst to the comb rows?,I would like to know what runs from the balancer in the statocyst to the comb rows.,True
+57287e512ca10214002da3f9,polite,Which languages used the Phags-pa script?,Could you tell me which languages used the Phags-pa script?,True
+57287e512ca10214002da3f9,indirect,Which languages used the Phags-pa script?,I would like to know which languages used the Phags-pa script.,True
+5727478cf1498d1400e8f59e,polite,Who receives higher salaries at private schools that charge higher tuition?,Could you tell me who receives higher salaries at private schools that charge higher tuition?,True
+5727478cf1498d1400e8f59e,indirect,Who receives higher salaries at private schools that charge higher tuition?,I would like to know who receives higher salaries at private schools that charge higher tuition.,True
+572a0ce11d04691400779700,polite,What bacteria lives inside a protective capsule that serves to prevent cell lysis?,Could you tell me what bacteria lives inside a protective capsule that serves to prevent cell lysis?,True
+572a0ce11d04691400779700,indirect,What bacteria lives inside a protective capsule that serves to prevent cell lysis?,I would like to know what bacteria lives inside a protective capsule that serves to prevent cell lysis.,True
+57300911947a6a140053cfba,polite,"Who threw gold into the Rhine, according to legend?","Could you tell me who threw gold into the Rhine, according to legend?",True
+57300911947a6a140053cfba,indirect,"Who threw gold into the Rhine, according to legend?","I would like to know who threw gold into the Rhine, according to legend.",True
+57280e1aff5b5019007d9bed,polite,Who discovered pottery found on Black Hammock Island?,Could you tell me who discovered pottery found on Black Hammock Island?,True
+57280e1aff5b5019007d9bed,indirect,Who discovered pottery found on Black Hammock Island?,I would like to know who discovered pottery found on Black Hammock Island.,True
+571156152419e3140095559c,polite,Who invented the notion of a steam engine's duty?,Could you tell me who invented the notion of a steam engine's duty?,True
+571156152419e3140095559c,indirect,Who invented the notion of a steam engine's duty?,I would like to know who invented the notion of a steam engine's duty.,True
+572facb0a23a5019007fc865,polite,Why were the initial suggestions for a devolved parliament before 1914 shelved?,Could you tell me why the initial suggestions for a devolved parliament before 1914 were shelved?,True
+572facb0a23a5019007fc865,indirect,Why were the initial suggestions for a devolved parliament before 1914 shelved?,I would like to know why the initial suggestions for a devolved parliament before 1914 were shelved.,True
+572863363acd2414000df989,polite,Who made up 19% of the student body in the 2012 Spring Quarter?,Could you tell me who made up 19% of the student body in the 2012 Spring Quarter?,True
+572863363acd2414000df989,indirect,Who made up 19% of the student body in the 2012 Spring Quarter?,I would like to know who made up 19% of the student body in the 2012 Spring Quarter.,True
+572fadcbb2c2fd140056832d,polite,What percentage of Scotland's voting population failed to actually vote?,Could you tell me what percentage of Scotland's voting population failed to actually vote?,True
+572fadcbb2c2fd140056832d,indirect,What percentage of Scotland's voting population failed to actually vote?,I would like to know what percentage of Scotland's voting population failed to actually vote.,True
+5726ddf6f1498d1400e8ee08,polite,Who wrote about the distillation of drinking water from sea water?,Could you tell me who wrote about the distillation of drinking water from sea water?,True
+5726ddf6f1498d1400e8ee08,indirect,Who wrote about the distillation of drinking water from sea water?,I would like to know who wrote about the distillation of drinking water from sea water.,True
+573330444776f41900660758,polite,What pope as a native of Poland?,Could you tell me what pope as a native of Poland?,True
+573330444776f41900660758,indirect,What pope as a native of Poland?,I would like to know what pope as a native of Poland.,True
+572ff293947a6a140053ce56,polite,Which river joins the Rhine in Duisburg?,Could you tell me which river joins the Rhine in Duisburg?,True
+572ff293947a6a140053ce56,indirect,Which river joins the Rhine in Duisburg?,I would like to know which river joins the Rhine in Duisburg.,True
+5728e5224b864d1900165036,polite,Who lived in a tree to prevent it from being cut down as a form of civil disobedience?,Could you tell me who lived in a tree to prevent it from being cut down as a form of civil disobedience?,True
+5728e5224b864d1900165036,indirect,Who lived in a tree to prevent it from being cut down as a form of civil disobedience?,I would like to know who lived in a tree to prevent it from being cut down as a form of civil disobedience.,True

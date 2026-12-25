@@ -1,0 +1,591 @@
+{
+  "settings": {
+    "seed": 2026,
+    "questions_planned": 40,
+    "questions_used": 40,
+    "pairs_used": 80,
+    "pairs_rejected": 0,
+    "sample_reduced_for_time": false,
+    "passages": 540,
+    "control_questions": 5,
+    "control_questions_with_changed_answer": 0
+  },
+  "summary": {
+    "all": {
+      "bm25": {
+        "overlap": {
+          "mean": 0.695,
+          "low": 0.635,
+          "high": 0.7525
+        },
+        "prompt_changed": {
+          "mean": 0.7125,
+          "low": 0.6,
+          "high": 0.8125
+        },
+        "ndcg_original": {
+          "mean": 0.8908,
+          "low": 0.7908,
+          "high": 0.975
+        },
+        "ndcg_rewritten": {
+          "mean": 0.8598,
+          "low": 0.7565,
+          "high": 0.9473
+        },
+        "ndcg_change": {
+          "mean": -0.031,
+          "low": -0.0638,
+          "high": -0.0092
+        }
+      },
+      "embeddings": {
+        "overlap": {
+          "mean": 0.9025,
+          "low": 0.8725,
+          "high": 0.9325
+        },
+        "prompt_changed": {
+          "mean": 0.375,
+          "low": 0.25,
+          "high": 0.5125
+        },
+        "ndcg_original": {
+          "mean": 0.882,
+          "low": 0.7925,
+          "high": 0.9539
+        },
+        "ndcg_rewritten": {
+          "mean": 0.8734,
+          "low": 0.7925,
+          "high": 0.9415
+        },
+        "ndcg_change": {
+          "mean": -0.0086,
+          "low": -0.0384,
+          "high": 0.0243
+        }
+      },
+      "original": {
+        "changed": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6427,
+          "low": 0.4981,
+          "high": 0.7812
+        }
+      },
+      "model_only": {
+        "changed": {
+          "mean": 0.175,
+          "low": 0.075,
+          "high": 0.3
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6452,
+          "low": 0.5029,
+          "high": 0.7794
+        }
+      },
+      "search_only": {
+        "changed": {
+          "mean": 0.125,
+          "low": 0.0375,
+          "high": 0.225
+        },
+        "exact_match": {
+          "mean": 0.5125,
+          "low": 0.35,
+          "high": 0.6625
+        },
+        "token_f1": {
+          "mean": 0.5991,
+          "low": 0.4533,
+          "high": 0.7401
+        }
+      },
+      "both": {
+        "changed": {
+          "mean": 0.2375,
+          "low": 0.125,
+          "high": 0.3625
+        },
+        "exact_match": {
+          "mean": 0.525,
+          "low": 0.375,
+          "high": 0.675
+        },
+        "token_f1": {
+          "mean": 0.6319,
+          "low": 0.4931,
+          "high": 0.763
+        }
+      },
+      "search_step": {
+        "changed": {
+          "mean": 0.125,
+          "low": 0.0375,
+          "high": 0.225
+        },
+        "exact_match": {
+          "mean": -0.0375,
+          "low": -0.1,
+          "high": 0.0
+        },
+        "token_f1": {
+          "mean": -0.0436,
+          "low": -0.1136,
+          "high": 0.0064
+        }
+      },
+      "model_step": {
+        "changed": {
+          "mean": 0.175,
+          "low": 0.075,
+          "high": 0.3
+        },
+        "exact_match": {
+          "mean": 0.0,
+          "low": -0.075,
+          "high": 0.075
+        },
+        "token_f1": {
+          "mean": 0.0025,
+          "low": -0.0614,
+          "high": 0.0749
+        }
+      },
+      "both_steps": {
+        "changed": {
+          "mean": 0.2375,
+          "low": 0.125,
+          "high": 0.3625
+        },
+        "exact_match": {
+          "mean": -0.025,
+          "low": -0.1,
+          "high": 0.05
+        },
+        "token_f1": {
+          "mean": -0.0108,
+          "low": -0.0789,
+          "high": 0.0612
+        }
+      },
+      "interaction": {
+        "changed": {
+          "mean": -0.0625,
+          "low": -0.1375,
+          "high": -0.0125
+        },
+        "exact_match": {
+          "mean": 0.0125,
+          "low": 0.0,
+          "high": 0.0375
+        },
+        "token_f1": {
+          "mean": 0.0303,
+          "low": -0.0072,
+          "high": 0.0828
+        }
+      }
+    },
+    "polite": {
+      "bm25": {
+        "overlap": {
+          "mean": 0.69,
+          "low": 0.625,
+          "high": 0.75
+        },
+        "prompt_changed": {
+          "mean": 0.675,
+          "low": 0.525,
+          "high": 0.825
+        },
+        "ndcg_original": {
+          "mean": 0.8908,
+          "low": 0.7908,
+          "high": 0.975
+        },
+        "ndcg_rewritten": {
+          "mean": 0.8506,
+          "low": 0.7446,
+          "high": 0.9408
+        },
+        "ndcg_change": {
+          "mean": -0.0402,
+          "low": -0.081,
+          "high": -0.0092
+        }
+      },
+      "embeddings": {
+        "overlap": {
+          "mean": 0.9,
+          "low": 0.865,
+          "high": 0.935
+        },
+        "prompt_changed": {
+          "mean": 0.3,
+          "low": 0.175,
+          "high": 0.45
+        },
+        "ndcg_original": {
+          "mean": 0.882,
+          "low": 0.7925,
+          "high": 0.9539
+        },
+        "ndcg_rewritten": {
+          "mean": 0.8671,
+          "low": 0.7844,
+          "high": 0.9373
+        },
+        "ndcg_change": {
+          "mean": -0.0149,
+          "low": -0.0496,
+          "high": 0.0215
+        }
+      },
+      "original": {
+        "changed": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6427,
+          "low": 0.4981,
+          "high": 0.7812
+        }
+      },
+      "model_only": {
+        "changed": {
+          "mean": 0.15,
+          "low": 0.05,
+          "high": 0.275
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6449,
+          "low": 0.5022,
+          "high": 0.7794
+        }
+      },
+      "search_only": {
+        "changed": {
+          "mean": 0.075,
+          "low": 0.0,
+          "high": 0.175
+        },
+        "exact_match": {
+          "mean": 0.525,
+          "low": 0.375,
+          "high": 0.675
+        },
+        "token_f1": {
+          "mean": 0.5977,
+          "low": 0.449,
+          "high": 0.7417
+        }
+      },
+      "both": {
+        "changed": {
+          "mean": 0.2,
+          "low": 0.075,
+          "high": 0.325
+        },
+        "exact_match": {
+          "mean": 0.525,
+          "low": 0.375,
+          "high": 0.675
+        },
+        "token_f1": {
+          "mean": 0.6199,
+          "low": 0.4735,
+          "high": 0.7567
+        }
+      },
+      "search_step": {
+        "changed": {
+          "mean": 0.075,
+          "low": 0.0,
+          "high": 0.175
+        },
+        "exact_match": {
+          "mean": -0.025,
+          "low": -0.075,
+          "high": 0.0
+        },
+        "token_f1": {
+          "mean": -0.045,
+          "low": -0.115,
+          "high": 0.0
+        }
+      },
+      "model_step": {
+        "changed": {
+          "mean": 0.15,
+          "low": 0.05,
+          "high": 0.275
+        },
+        "exact_match": {
+          "mean": 0.0,
+          "low": -0.075,
+          "high": 0.075
+        },
+        "token_f1": {
+          "mean": 0.0022,
+          "low": -0.0616,
+          "high": 0.0726
+        }
+      },
+      "both_steps": {
+        "changed": {
+          "mean": 0.2,
+          "low": 0.075,
+          "high": 0.325
+        },
+        "exact_match": {
+          "mean": -0.025,
+          "low": -0.125,
+          "high": 0.05
+        },
+        "token_f1": {
+          "mean": -0.0228,
+          "low": -0.1068,
+          "high": 0.0522
+        }
+      },
+      "interaction": {
+        "changed": {
+          "mean": -0.025,
+          "low": -0.075,
+          "high": 0.0
+        },
+        "exact_match": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "token_f1": {
+          "mean": 0.02,
+          "low": 0.0,
+          "high": 0.06
+        }
+      }
+    },
+    "indirect": {
+      "bm25": {
+        "overlap": {
+          "mean": 0.7,
+          "low": 0.63,
+          "high": 0.765
+        },
+        "prompt_changed": {
+          "mean": 0.75,
+          "low": 0.6,
+          "high": 0.875
+        },
+        "ndcg_original": {
+          "mean": 0.8908,
+          "low": 0.7908,
+          "high": 0.975
+        },
+        "ndcg_rewritten": {
+          "mean": 0.869,
+          "low": 0.7657,
+          "high": 0.9565
+        },
+        "ndcg_change": {
+          "mean": -0.0217,
+          "low": -0.056,
+          "high": 0.0
+        }
+      },
+      "embeddings": {
+        "overlap": {
+          "mean": 0.905,
+          "low": 0.87,
+          "high": 0.94
+        },
+        "prompt_changed": {
+          "mean": 0.45,
+          "low": 0.3,
+          "high": 0.6
+        },
+        "ndcg_original": {
+          "mean": 0.882,
+          "low": 0.7925,
+          "high": 0.9539
+        },
+        "ndcg_rewritten": {
+          "mean": 0.8796,
+          "low": 0.7985,
+          "high": 0.9481
+        },
+        "ndcg_change": {
+          "mean": -0.0024,
+          "low": -0.0316,
+          "high": 0.0284
+        }
+      },
+      "original": {
+        "changed": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6427,
+          "low": 0.4981,
+          "high": 0.7812
+        }
+      },
+      "model_only": {
+        "changed": {
+          "mean": 0.2,
+          "low": 0.075,
+          "high": 0.325
+        },
+        "exact_match": {
+          "mean": 0.55,
+          "low": 0.4,
+          "high": 0.7
+        },
+        "token_f1": {
+          "mean": 0.6455,
+          "low": 0.5029,
+          "high": 0.7799
+        }
+      },
+      "search_only": {
+        "changed": {
+          "mean": 0.175,
+          "low": 0.075,
+          "high": 0.3
+        },
+        "exact_match": {
+          "mean": 0.5,
+          "low": 0.35,
+          "high": 0.65
+        },
+        "token_f1": {
+          "mean": 0.6006,
+          "low": 0.4552,
+          "high": 0.7396
+        }
+      },
+      "both": {
+        "changed": {
+          "mean": 0.275,
+          "low": 0.15,
+          "high": 0.425
+        },
+        "exact_match": {
+          "mean": 0.525,
+          "low": 0.375,
+          "high": 0.675
+        },
+        "token_f1": {
+          "mean": 0.644,
+          "low": 0.5049,
+          "high": 0.7743
+        }
+      },
+      "search_step": {
+        "changed": {
+          "mean": 0.175,
+          "low": 0.075,
+          "high": 0.3
+        },
+        "exact_match": {
+          "mean": -0.05,
+          "low": -0.125,
+          "high": 0.0
+        },
+        "token_f1": {
+          "mean": -0.0421,
+          "low": -0.115,
+          "high": 0.015
+        }
+      },
+      "model_step": {
+        "changed": {
+          "mean": 0.2,
+          "low": 0.075,
+          "high": 0.325
+        },
+        "exact_match": {
+          "mean": 0.0,
+          "low": -0.075,
+          "high": 0.075
+        },
+        "token_f1": {
+          "mean": 0.0028,
+          "low": -0.0614,
+          "high": 0.074
+        }
+      },
+      "both_steps": {
+        "changed": {
+          "mean": 0.275,
+          "low": 0.15,
+          "high": 0.425
+        },
+        "exact_match": {
+          "mean": -0.025,
+          "low": -0.1,
+          "high": 0.05
+        },
+        "token_f1": {
+          "mean": 0.0012,
+          "low": -0.0655,
+          "high": 0.0724
+        }
+      },
+      "interaction": {
+        "changed": {
+          "mean": -0.1,
+          "low": -0.2,
+          "high": -0.025
+        },
+        "exact_match": {
+          "mean": 0.025,
+          "low": 0.0,
+          "high": 0.075
+        },
+        "token_f1": {
+          "mean": 0.0406,
+          "low": -0.0144,
+          "high": 0.1111
+        }
+      }
+    }
+  }
+}
